@@ -1,0 +1,8 @@
+{
+  "name": "TOEFL iBT 2026 Email Evaluator",
+  "description": "A specialized AI-powered tool for evaluating TOEFL iBT 2026 'Write an Email' tasks with strict adherence to official ETS rubrics and timed writing sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
